@@ -15,7 +15,6 @@
     This step creates the user arosalez.
     $ sudo passwd arosalez 
     create the password
-    
     validate that users have been created
     $ sudo cat /etc/passwd | cut -d: -f1 
     to look at the contents of the /etc/passwd file.
@@ -25,7 +24,6 @@
     a command that searches for a string in a file
     $ ls /etc/passwd | grep hello: ls /etc/passwd
     list all the files in the /etc/passwd folder
-
 9.  $ userdel -r jdoe
     command to delete user aaccount
 10. $ passwd major
@@ -34,11 +32,6 @@
     $ sudo groupadd Sales
     verify that the group was added
     $ cat /etc/group
-    To add the user arosalez to the Sales group
-    $ sudo usermod -a -G Sales arosalez 
-    To verify that the user was added
-    $ cat /etc/group
-
 11. To add the user arosalez to the Sales group
     $ sudo usermod -a -G Sales arosalez 
     To verify that the user was added
