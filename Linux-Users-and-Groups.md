@@ -26,11 +26,6 @@
     $ ls /etc/passwd | grep hello: ls /etc/passwd
     list all the files in the /etc/passwd folder
 
-![linux02](https://user-images.githubusercontent.com/88489024/215440485-3087b93a-2c9e-4f6b-965b-7043e4038809.png)
-
-
-![linux03](https://user-images.githubusercontent.com/88489024/215440906-32b1a431-0d81-4891-9a4d-eae220a20c83.png)
-
 9.  $ userdel -r jdoe
     command to delete user aaccount
 10. $ passwd major
@@ -44,15 +39,11 @@
     To verify that the user was added
     $ cat /etc/group
 
-![linux05](https://user-images.githubusercontent.com/88489024/215445764-eb8c2d3e-3e1c-43b3-b8d3-e17612cc0603.png)
-
 11. To add the user arosalez to the Sales group
     $ sudo usermod -a -G Sales arosalez 
     To verify that the user was added
     $ cat /etc/group
 
-![linux04](https://user-images.githubusercontent.com/88489024/215445347-68f5723f-edda-49c8-878e-2ecf2ada49af.png)
-******
-![linux06](https://user-images.githubusercontent.com/88489024/215446245-e4216a70-2fd1-4dc6-85a2-bf9140a9f620.png)
+
 
 
