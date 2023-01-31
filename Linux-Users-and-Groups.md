@@ -1,4 +1,5 @@
 1.  Standard input - stdin command
+
     $ cat 0<myfirstscript
 2.  Standard output - stdout command
     $ ls -l l>folder.txt
